@@ -1,0 +1,18 @@
+# Allwinner H313 quad core 2GB LPDDR3 16GB eMMC AIC8800D80 SDIO WiFi/BT TV stick
+BOARD_NAME="MX10 F3 TV Stick"
+BOARD_VENDOR="allwinner"
+BOARDFAMILY="sun50iw9"
+BOARD_MAINTAINER="Maxulch1k"
+INTRODUCED="2026"
+BOOTCONFIG="mx10_f3_defconfig"
+BOOT_FDT_FILE="allwinner/sun50i-h313-mx10-f3.dtb"
+BOOT_LOGO="desktop"
+KERNEL_TARGET="current,edge"
+KERNEL_TEST_TARGET="current"
+FORCE_BOOTSCRIPT_UPDATE="yes"
+OVERLAY_PREFIX="sun50i-h616"
+
+enable_extension "radxa-aic8800"
+AIC8800_TYPE="sdio"
+AIC8800_SDIO_BT="yes"
+AIC8800_BT_UART="/dev/ttyS1"
